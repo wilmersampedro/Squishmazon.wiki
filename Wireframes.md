@@ -1,6 +1,6 @@
 ## Landing Page: 
-![image](https://github.com/wilmersampedro/Wilmazon/assets/143149304/85dc802d-bc5e-4a3a-b6d2-d53a3d8297d2)
+![image](https://github.com/wilmersampedro/Wilmazon/assets/143149304/05772ee5-4135-440c-adf2-afcdd6210b0e)
 ## Product Detail Page: 
-![image](https://github.com/wilmersampedro/Wilmazon/assets/143149304/ef79f94a-d750-420f-adbb-558bf6a7aefa)
+![image](https://github.com/wilmersampedro/Wilmazon/assets/143149304/15f48a85-b1a3-4576-84b6-cd24a7753bb5)
 ## Shopping Cart Page: 
-![image](https://github.com/wilmersampedro/Wilmazon/assets/143149304/d4c30523-e832-445b-841b-8645d79f69e5)
+![image](https://github.com/wilmersampedro/Wilmazon/assets/143149304/528d338d-b8ab-417b-bf93-3c55abaf349e)
